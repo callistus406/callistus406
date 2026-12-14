@@ -1,6 +1,6 @@
 # 👋 UKAOBASI CALLISTUS
 
-### 🤖 AI Engineer · 🏗️ Software Architect · 🚀 Product-Minded Builder
+### 🤖 AI Engineer · 🏗️ Software Engineer · 🚀 Product-Minded Builder
 
 **I build intelligent systems and turn complex business problems into scalable technology products.**
 
